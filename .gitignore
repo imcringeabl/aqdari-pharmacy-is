@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+Prototype/data/demo.db
+.ipynb_checkpoints/

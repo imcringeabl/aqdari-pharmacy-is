@@ -1,0 +1,5 @@
+supplier_id,name,lead_time_days,email
+1,Steppe Pharm Distribution,3,orders@steppepharm.example
+2,Almaty MedSupply,2,sales@almatymed.example
+3,Eurasia Pharma Logistics,5,kz@eurasiapl.example
+4,Nomad Health Trade,4,hello@nomadhealth.example

@@ -1,0 +1,21 @@
+{
+  "train_rows": 11520,
+  "test_rows": 1920,
+  "train_weeks": "2025-10-20 to 2026-09-14",
+  "test_origins": "2026-09-21 to 2026-11-09",
+  "wape_ai_pct": 16.3,
+  "wape_baseline_pct": 23.9,
+  "mae_ai_units": 5.58,
+  "mae_baseline_units": 8.19,
+  "bias_ai_pct": -2.9,
+  "bias_baseline_pct": -12.7,
+  "safety_factor_z": 1.0,
+  "sim_period": "2026-09-28 to 2026-11-29",
+  "sim_lost_pct_asis": 4.67,
+  "sim_lost_pct_ai": 2.51,
+  "sim_lost_kzt_asis": 3752680,
+  "sim_lost_kzt_ai": 2129520,
+  "sim_avg_inv_kzt_asis": 3943140,
+  "sim_avg_inv_kzt_ai": 4505759,
+  "forecast_origin_week": "2026-11-23"
+}

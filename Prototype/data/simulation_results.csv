@@ -1,0 +1,3 @@
+policy,units_sold,units_lost,lost_demand_pct,lost_revenue_kzt,avg_inventory_value_kzt
+AS-IS rule of thumb,35271,1728,4.67,3752680,3943140
+AI forecast + safety stock,36071,928,2.51,2129520,4505759

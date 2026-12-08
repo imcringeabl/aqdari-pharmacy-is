@@ -1,0 +1,41 @@
+product_id,name,category,unit_price_kzt,unit_cost_kzt,is_prescription,supplier_id
+1,Paracetamol 500 mg No20,Cold & Flu,450,270,0,1
+2,Ibuprofen 400 mg No20,Pain relief,890,520,0,1
+3,Ambroxol syrup 100 ml,Cold & Flu,1350,800,0,2
+4,Xylometazoline nasal spray,Cold & Flu,990,560,0,2
+5,Throat lozenges No24,Cold & Flu,1650,990,0,3
+6,Oseltamivir 75 mg No10,Cold & Flu,6900,4700,1,3
+7,Hot lemon flu powder No10,Cold & Flu,2400,1450,0,4
+8,Face masks No50,Cold & Flu,1900,900,0,4
+9,Cetirizine 10 mg No10,Allergy,760,420,0,1
+10,Loratadine 10 mg No10,Allergy,640,350,0,1
+11,Mometasone nasal spray,Allergy,4800,3100,1,3
+12,Antihistamine eye drops,Allergy,2300,1400,0,2
+13,Vitamin C 1000 mg No20,Vitamins,2100,1150,0,4
+14,Vitamin D3 2000 IU No60,Vitamins,3900,2200,0,4
+15,Multivitamin adult No30,Vitamins,5200,3000,0,4
+16,Omega-3 1000 mg No60,Vitamins,6400,3800,0,4
+17,Omeprazole 20 mg No30,Digestive,1250,700,0,1
+18,Activated charcoal No20,Digestive,300,160,0,2
+19,Oral rehydration salts No10,Digestive,1100,620,0,2
+20,Loperamide 2 mg No20,Digestive,680,380,0,2
+21,Pancreatin 25 U No50,Digestive,1450,820,0,1
+22,Amoxicillin 500 mg No16,Antibiotics,1900,1150,1,3
+23,Azithromycin 500 mg No3,Antibiotics,2600,1600,1,3
+24,Amlodipine 5 mg No30,Cardio,1150,640,1,1
+25,Lisinopril 10 mg No30,Cardio,980,540,1,1
+26,Bisoprolol 5 mg No30,Cardio,1400,800,1,1
+27,Metformin 850 mg No60,Diabetes,1700,950,1,3
+28,Glucose test strips No50,Diabetes,8900,6200,0,3
+29,Chlorhexidine 0.05% 100 ml,First aid,350,180,0,2
+30,Elastic bandage 5 m,First aid,1200,650,0,2
+31,Adhesive plasters No20,First aid,650,330,0,2
+32,Hydrogen peroxide 3% 100 ml,First aid,250,120,0,2
+33,Digital thermometer,Devices,2900,1700,0,4
+34,Blood pressure monitor,Devices,21900,15500,0,4
+35,Baby fever syrup 100 ml,Baby care,1950,1150,0,1
+36,Baby diaper cream 50 g,Baby care,2700,1600,0,4
+37,Sunscreen SPF50 50 ml,Skin care,6900,4100,0,4
+38,Hand cream 75 ml,Skin care,1400,750,0,4
+39,Magnesium B6 No50,Vitamins,3600,2050,0,4
+40,Diclofenac gel 50 g,Pain relief,1600,900,0,1

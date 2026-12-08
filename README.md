@@ -5,6 +5,8 @@ Inventory management information system for a 6-branch pharmacy chain in Almaty:
 **Team:** Dalishova Arai · Kaldanova Lina · Beloussova Darya · Kamaliyev Abylaikhan · Abilmazhin Arsen
 **Instructor:** Saimasayeva Sholpan
 
+**Live demo:** https://aqdari-pharmacy.streamlit.app
+
 ## Contents
 
 | Path | What it is |

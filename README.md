@@ -7,7 +7,7 @@ Inventory management information system for a 6-branch pharmacy chain in Almaty:
 
 **Live demo:** https://aqdari-pharmacy.streamlit.app
 
-**Demo video (2 min):** [demo/prototype-demo.mp4](demo/prototype-demo.mp4) — point of sale → AI reorder → receiving → dashboard → SQL
+**Demo video (2 min):** [watch on Google Drive](https://drive.google.com/file/d/1iR0Cx4EAGWk68Sc1JywgBNYQ8TIoy_z8/view?usp=drivesdk) · [download from this repo](demo/prototype-demo.mp4) — point of sale → AI reorder → receiving → dashboard → SQL
 
 ## Contents
 
